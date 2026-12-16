@@ -12,7 +12,7 @@ class Solution {
       if (seen[num-1] == 0) {
         seen[num-1] = num
       // we have seen this number before - it's a duplicate
-      } else if (seen[num-1] != 0) {
+      } else {
         res[0] = num
       }
     }
