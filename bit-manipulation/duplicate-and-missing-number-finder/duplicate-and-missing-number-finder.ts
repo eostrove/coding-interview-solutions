@@ -3,34 +3,23 @@
 
 class Solution {
   findErrorNums(nums: number[]): number[] {
-    nums.sort((a, b) => a - b)
-    let res = [Infinity, Infinity]
-    for (let i = 0; i < nums.length; i++) {
-      if (i < 1) {
-        if (nums[i] != 1) {
-          res[1] = 1
-        }
-      } else {
-        // we found a duplicate
-        if (nums[i-1] == nums[i]) {
-          res[0] = nums[i]
-        // we found a missing value
-        } else if (nums[i-1] + 1 < nums[i]) {
-          res[1] = nums[i] - 1
-        // the last val in nums is not lenght of nums, so it's the missing value
-        }
-        if (i == nums.length - 1 && nums[i] != nums.length) {
-          res[1] = nums.length
-        }
+    // use array to store the numbers we've seen
+    const seen = new Array<number>(nums.length).fill(0)
+
+    const res = [0, 0]
+    for (let num of nums) {
+      // we haven't seen this number yet
+      if (seen[num-1] == 0) {
+        seen[num-1] = num
+      // we have seen this number before - it's a duplicate
+      } else if (seen[num-1] != 0) {
+        res[0] = num
       }
     }
+    const missingNum = seen.indexOf(0) + 1
+    res[1] = missingNum
     return res
   }
 }
-
-// walk through example
-// [1,1,2,3]
-//      i
-// res = [1, inf]
 
 export { Solution };
