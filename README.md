@@ -2,13 +2,6 @@
 
 My solutions to coding interview problems in Python, grouped by pattern: sorting, recursion, graph traversal, simulation. Each one passed the problem's tests when I submitted it.
 
-I practice on [Firecode](https://firecode.io/?ref=gh), which brings problems back on a spaced-repetition schedule.
-
-## Progress
-
-59 problems solved · Easy 42 · Medium 17 · Hard 0
-Languages: Python 59 · Patterns: 20 · Last solved: 2026-11-25
-
 ## Solved problems
 
 | Problem | Pattern | Difficulty | Language | Solution |
@@ -48,7 +41,7 @@ Languages: Python 59 · Patterns: 20 · Last solved: 2026-11-25
 | [Product of Array Except Self](https://firecode.io/firelogs/problems/385-array-multiplicative-exclusion?ref=gh) | Prefix sum | Medium | Python | [product-of-array-except-self.py](prefix-sum/product-of-array-except-self/product-of-array-except-self.py) |
 | [Better recursive raise to power](https://firecode.io/firelogs/problems/30-better-recursive-raise-to-power?ref=gh) | Recursion | Easy | Python | [better-recursive-raise-to-power.py](recursion/better-recursive-raise-to-power/better-recursive-raise-to-power.py) |
 | [Count the leaves of a binary tree](https://firecode.io/firelogs/problems/36-count-the-leaves-of-a-binary-tree?ref=gh) | Recursion | Easy | Python | [count-the-leaves-of-a-binary-tree.py](recursion/count-the-leaves-of-a-binary-tree/count-the-leaves-of-a-binary-tree.py) |
-| [Mutate DNA pairs](https://firecode.io/firelogs/problems/21-mutate-dna-pairs?ref=gh) | Recursion | Easy | Python | [mutate-dna-pairs.py](recursion/mutate-dna-pairs/mutate-dna-pairs.py) |
+| [Mutate DNA pairs](https://firecode.io/firelogs/problems/21-mutate-dna-pairs?ref=gh) | Recursion | Easy | Python, TypeScript | [mutate-dna-pairs.py](recursion/mutate-dna-pairs/mutate-dna-pairs.py), [mutate-dna-pairs.ts](recursion/mutate-dna-pairs/mutate-dna-pairs.ts) |
 | [Recursively delete the n<sup>th</sup> node of a linked list](https://firecode.io/firelogs/problems/27-recursively-delete-the-nth-node-of-a-linked-list?ref=gh) | Recursion | Easy | Python | [recursively-delete-the-nth-node-of-a-linked-list.py](recursion/recursively-delete-the-nth-node-of-a-linked-list/recursively-delete-the-nth-node-of-a-linked-list.py) |
 | [Recursively find the maximum node of a binary tree](https://firecode.io/firelogs/problems/34-recursively-find-the-maximum-node-of-a-binary-tree?ref=gh) | Recursion | Easy | Python | [recursively-find-the-maximum-node-of-a-binary-tree.py](recursion/recursively-find-the-maximum-node-of-a-binary-tree/recursively-find-the-maximum-node-of-a-binary-tree.py) |
 | [Size of Binary Tree](https://firecode.io/firelogs/problems/33-find-the-size-of-the-binary-tree?ref=gh) | Recursion | Easy | Python | [size-of-binary-tree.py](recursion/size-of-binary-tree/size-of-binary-tree.py) |
@@ -72,3 +65,5 @@ Languages: Python 59 · Patterns: 20 · Last solved: 2026-11-25
 | [Keyboard Long Press Validator](https://firecode.io/problems/py/keyboard-long-press-validator?ref=gh) | Two pointers | Easy | Python | [keyboard-long-press-validator.py](two-pointers/keyboard-long-press-validator/keyboard-long-press-validator.py) |
 | [Optimizing Lifeboat Allocation](https://firecode.io/problems/py/optimizing-lifeboat-allocation?ref=gh) | Two pointers | Medium | Python | [optimizing-lifeboat-allocation.py](two-pointers/optimizing-lifeboat-allocation/optimizing-lifeboat-allocation.py) |
 | [Sort Colors](https://firecode.io/firelogs/problems/222-color-segregation-challenge?ref=gh) | Two pointers | Medium | Python | [sort-colors.py](two-pointers/sort-colors/sort-colors.py) |
+
+<sub>Problems sourced from [Firecode](https://firecode.io/?ref=gh)</sub>
