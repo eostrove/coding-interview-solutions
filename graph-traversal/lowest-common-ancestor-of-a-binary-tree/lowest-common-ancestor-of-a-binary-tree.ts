@@ -17,6 +17,7 @@ class Solution {
       } else if (right) {
         return right
       }
+      return null;
     }
     return dfs(root)
   }
