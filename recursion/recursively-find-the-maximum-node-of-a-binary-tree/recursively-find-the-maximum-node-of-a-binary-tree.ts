@@ -3,8 +3,9 @@
 
 class Solution {
   maxData(root: TreeNode | null): number {
+    const outOfRange = -10001
     function dfs(node: TreeNode): number {
-      if (!node) return -1001;
+      if (!node) return outOfRange;
       const left = dfs(node.left);
       const right = dfs(node.right);
       return Math.max(left, right, node.data)
