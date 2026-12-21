@@ -8,13 +8,10 @@ class Solution {
     let [l, r] = [0, people.length - 1];
     while (l <= r) {
       if (people[l] + people[r] <= limit) {
-        boatsRequired++;
         l++;
-        r--;
-      } else {
+      }
         boatsRequired++;
         r--;
-      }
     }
     return boatsRequired;
   }
