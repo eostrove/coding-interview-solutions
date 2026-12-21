@@ -64,7 +64,7 @@ My solutions to coding interview problems in Python, grouped by pattern: sorting
 | [Minimal Bit Flips for Alternating Pattern](https://firecode.io/problems/py/minimal-bit-flips-for-alternating-pattern?ref=gh) | String | Easy | Python | [minimal-bit-flips-for-alternating-pattern.py](string/minimal-bit-flips-for-alternating-pattern/minimal-bit-flips-for-alternating-pattern.py) |
 | [Implement Trie (Prefix Tree)](https://firecode.io/problems/py/implement-trie-prefix-tree?ref=gh) | Trie | Medium | Python | [implement-trie-prefix-tree.py](trie/implement-trie-prefix-tree/implement-trie-prefix-tree.py) |
 | [Keyboard Long Press Validator](https://firecode.io/problems/py/keyboard-long-press-validator?ref=gh) | Two pointers | Easy | Python | [keyboard-long-press-validator.py](two-pointers/keyboard-long-press-validator/keyboard-long-press-validator.py) |
-| [Optimizing Lifeboat Allocation](https://firecode.io/problems/py/optimizing-lifeboat-allocation?ref=gh) | Two pointers | Medium | Python | [optimizing-lifeboat-allocation.py](two-pointers/optimizing-lifeboat-allocation/optimizing-lifeboat-allocation.py) |
+| [Optimizing Lifeboat Allocation](https://firecode.io/problems/py/optimizing-lifeboat-allocation?ref=gh) | Two pointers | Medium | Python, TypeScript | [optimizing-lifeboat-allocation.py](two-pointers/optimizing-lifeboat-allocation/optimizing-lifeboat-allocation.py), [optimizing-lifeboat-allocation.ts](two-pointers/optimizing-lifeboat-allocation/optimizing-lifeboat-allocation.ts) |
 | [Sort Colors](https://firecode.io/firelogs/problems/222-color-segregation-challenge?ref=gh) | Two pointers | Medium | Python | [sort-colors.py](two-pointers/sort-colors/sort-colors.py) |
 
 <sub>Problems sourced from [Firecode](https://firecode.io/?ref=gh)</sub>
