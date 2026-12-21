@@ -6,7 +6,7 @@ class Solution {
     const res = [];
     let [i, j] = [0, 0];
     while (i < arr1.length || j < arr2.length) {
-      if (i == arr1.length || arr2[j] <= arr1[i]) {
+      if (i === arr1.length || arr2[j] <= arr1[i]) {
         res.push(arr2[j]);
         j++;
       } else {
